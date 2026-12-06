@@ -1,0 +1,96 @@
+{
+    "name": "New scenario",
+    "flow": [
+        {
+            "id": 1,
+            "module": "gateway:CustomWebHook",
+            "version": 1,
+            "parameters": {
+                "hook": 4244039,
+                "maxResults": 1
+            },
+            "mapper": {},
+            "metadata": {
+                "designer": {
+                    "x": 0,
+                    "y": 0
+                },
+                "setupValidation": {
+                    "result": {
+                        "valid": true,
+                        "fields": []
+                    },
+                    "version": 1,
+                    "configuration": "4f886477e8433f13"
+                },
+                "restore": {
+                    "parameters": {
+                        "hook": {
+                            "data": {
+                                "editable": "true"
+                            },
+                            "label": "AcadMate_Webhook"
+                        }
+                    }
+                },
+                "parameters": [
+                    {
+                        "name": "hook",
+                        "type": "hook:gateway-webhook",
+                        "label": "Webhook",
+                        "required": true
+                    },
+                    {
+                        "name": "maxResults",
+                        "type": "number",
+                        "label": "Maximum number of results"
+                    }
+                ]
+            }
+        },
+        {
+            "id": 8,
+            "module": "gateway:WebhookRespond",
+            "version": 1,
+            "parameters": {},
+            "mapper": {
+                "body": "{\"fulfillmentText\":\"{{if(contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"-em\\\") | contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"entrepreneurial mindset\\\") | contains(lower(1.queryResult.queryText); \\\"entrepreneurial mindset\\\"); \\\"Entrepreneurial Mindset (EM): The course tracker states that there is no end-term exam. Faculty: Mr. Gagan Jain.\\\"; if(contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"-tcc\\\") | contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"-cv2\\\") | contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"cv interview\\\") | contains(lower(1.queryResult.queryText); \\\"cv interview\\\") | contains(lower(1.queryResult.queryText); \\\"tcc\\\") | contains(lower(1.queryResult.queryText); \\\"cv2\\\"); \\\"CV Interview Workshop (CV2/TCC): The course tracker states that there is no end-term exam. Provider: The Career Company.\\\"; if(contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"-pm2\\\") | contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"product management-ii\\\") | contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"product management ii\\\") | contains(lower(1.queryResult.queryText); \\\"pm2\\\") | contains(lower(1.queryResult.queryText); \\\"product management-ii\\\"); \\\"Product Management-II (PM2): The course tracker lists 25 November 2026 as the end-term exam date; no exam time is specified. Faculty: Dr. Anand Fadte.\\\"; if(contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"-me\\\") | contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"micro economics\\\") | contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"microeconomics\\\") | contains(lower(1.queryResult.queryText); \\\"micro economics\\\") | contains(lower(1.queryResult.queryText); \\\"microeconomics\\\"); \\\"Micro Economics (ME): The course tracker states that there is no end-term exam. Faculty: Prof. Gopal Naik.\\\"; if(contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"-la\\\") | contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"leadership accelerator\\\") | contains(lower(1.queryResult.queryText); \\\"leadership accelerator\\\") | contains(lower(1.queryResult.queryText); \\\"la exam\\\"); \\\"Leadership Accelerator (LA): The main exam calendar lists Wednesday, 16 December 2026, while the course tracker appears to indicate 23 December. Please confirm the date with the academic office. Listed slots: 09:30 AM–11:00 AM and 11:15 AM–12:45 PM. Faculty: Col. Rajiv Bhargava.\\\"; if(contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"-ux\\\") | contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"ui/ux\\\") | contains(lower(1.queryResult.queryText); \\\"ui/ux\\\") | contains(lower(1.queryResult.queryText); \\\"ux exam\\\"); \\\"Introduction to UI/UX (UX): End Term Exam on Tuesday, 22 December 2026. Exam slots: 09:30 AM–11:00 AM and 11:15 AM–12:45 PM. Faculty: Ms. Avni Mathur.\\\"; if(contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"-iet\\\") | contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"emerging technologies\\\") | contains(lower(1.queryResult.queryText); \\\"iet\\\") | contains(lower(1.queryResult.queryText); \\\"emerging technologies\\\"); \\\"Introduction to Emerging Technologies (IET): End Term Exam on Monday, 21 December 2026. Exam slots: 09:30 AM–11:00 AM and 11:15 AM–12:45 PM. Faculty: Mr. Laxminarayanan G.\\\"; if(contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"-mrm\\\") | contains(lower(ifempty(1.queryResult.parameters.course_name; 1.queryResult.queryText)); \\\"market research\\\") | contains(lower(1.queryResult.queryText); \\\"mrm\\\") | contains(lower(1.queryResult.queryText); \\\"market research\\\"); \\\"Market Research Methods (MRM): End Term Exam on Thursday, 24 December 2026. Exam slots: 09:30 AM–11:00 AM and 11:15 AM–12:45 PM. Faculty: Dr. Amar Saxena.\\\"; if(contains(lower(1.queryResult.queryText); \\\"next exam\\\") | contains(lower(1.queryResult.queryText); \\\"upcoming exam\\\") | contains(lower(1.queryResult.queryText); \\\"next test\\\"); \\\"The next clearly listed end-term exam is Leadership Accelerator (LA), scheduled for Wednesday, 16 December 2026. The timetable has a conflicting course-tracker entry showing 23 December for LA, so please confirm the date with the academic office. The listed exam slots are 09:30 AM–11:00 AM and 11:15 AM–12:45 PM.\\\"; \\\"I can help with IET, UX, LA, MRM, ME, PM2, CV2/TCC and EM. Please mention the course name or code.\\\")))))))))}}\"}",
+                "status": 200,
+                "headers": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json; charset=utf-8"
+                    }
+                ]
+            },
+            "metadata": {
+                "designer": {
+                    "x": 679,
+                    "y": 426,
+                    "name": "Return answer to Dialogflow"
+                }
+            }
+        }
+    ],
+    "metadata": {
+        "instant": true,
+        "version": 1,
+        "scenario": {
+            "roundtrips": 1,
+            "maxErrors": 3,
+            "autoCommit": true,
+            "autoCommitTriggerLast": true,
+            "sequential": false,
+            "slots": null,
+            "confidential": false,
+            "dataloss": false,
+            "dlq": false,
+            "freshVariables": false
+        },
+        "designer": {
+            "orphans": []
+        },
+        "zone": "eu1.make.com",
+        "notes": []
+    }
+}

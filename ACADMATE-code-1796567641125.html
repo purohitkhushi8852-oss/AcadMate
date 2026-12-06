@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#201a4b" />
+  <meta name="description" content="AcadMate — your always-on academic companion for exams, courses, attendance and campus questions." />
+  <title>AcadMate — Your academic companion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+:root{--ink:#20231e;--muted:#77796f;--green:#0b4637;--green2:#145b46;--green-soft:#e7f1e9;--line:#e6e2d8;--paper:#f5f3ec;--white:#fffefa;--mint:#b9ddc6;--shadow:0 26px 80px rgba(35,42,31,.14)}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:'DM Sans',Arial,sans-serif;color:var(--ink);background:#e9e6de}body{min-height:100vh;padding:24px}
+.app{max-width:1500px;min-height:calc(100vh - 48px);margin:auto;background:var(--paper);border:1px solid #e3dfd5;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);display:grid;grid-template-columns:minmax(0,1.08fr) minmax(430px,.92fr);position:relative}
+.left{padding:clamp(28px,5vw,72px);display:flex;flex-direction:column;position:relative;overflow:hidden;background:#f6f4ed}.left:before{content:"";position:absolute;width:390px;height:390px;border:1px solid rgba(11,70,55,.08);border-radius:50%;right:-210px;top:80px;box-shadow:0 0 0 34px rgba(11,70,55,.018),0 0 0 70px rgba(11,70,55,.014);pointer-events:none}
+.brand{display:flex;align-items:center;gap:11px;position:relative;z-index:1}.brandmark{width:43px;height:43px;border-radius:50%;background:transparent;display:grid;place-items:center;color:var(--green);box-shadow:none}.brandname{font-family:'Playfair Display',Georgia,serif;font-size:25px;font-weight:700;letter-spacing:-1px;color:#22251f}.brandtag{display:none}.live{margin-left:8px;border:1px solid #e4e0d5;background:#eeece4;border-radius:99px;padding:8px 12px;font-size:9px;color:#62685d;font-weight:700;display:flex;align-items:center;gap:7px;letter-spacing:.55px}.live i,.online i{width:7px;height:7px;border-radius:50%;background:#45a86c;box-shadow:0 0 0 4px #45a86c20;display:inline-block}
+.hero{margin:auto 0;max-width:610px;padding:64px 0 54px;position:relative;z-index:1}.eyebrow{display:none}h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(43px,5.1vw,72px);line-height:1.04;letter-spacing:-1.9px;margin:19px 0 18px;color:#20231e;font-weight:600}h1 span{color:#315b45;font-style:normal}.lead{font-size:16px;line-height:1.75;color:#696d64;max-width:530px;margin:0}
+.feature-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:25px}.feature-pill{display:flex;align-items:center;gap:8px;border:1px solid #e5e1d7;background:#fffdf8;padding:9px 12px;border-radius:8px;font-size:10px;color:#5d655b;font-weight:600}.feature-pill svg{color:#38664d}.section-head{display:flex;justify-content:space-between;align-items:center;margin:0 0 13px}.section-head strong{font-family:'Playfair Display',Georgia,serif;font-size:17px;letter-spacing:-.2px}.section-head span{font-size:9px;color:#929388;letter-spacing:1px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;position:relative;z-index:1}.card{border:1px solid #e5e1d7;background:#fffdf8;border-radius:10px;padding:16px;min-height:112px;box-shadow:0 3px 12px rgba(35,42,31,.025);transition:transform .2s,box-shadow .2s,border-color .2s}.card:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(35,42,31,.07);border-color:#b9cbbd}.card-icon{width:31px;height:31px;border-radius:8px;background:#edf3eb;color:#245b42;display:grid;place-items:center;margin-bottom:10px}.card strong{font-family:'Playfair Display',Georgia,serif;font-size:14px;display:block;margin-bottom:5px}.card p{font-size:10px;line-height:1.5;color:#77796f;margin:0}.left-footer{display:flex;justify-content:space-between;gap:14px;align-items:center;margin-top:30px;color:#99998e;font-size:9px}.secure-note{display:flex;align-items:center;gap:7px}
+.right{background:#073e30;padding:18px;position:relative;display:flex;min-height:calc(100vh - 50px);overflow:hidden}.right:before,.right:after{content:"";position:absolute;border:1px solid #ffffff12;border-radius:50%;pointer-events:none}.right:before{width:460px;height:460px;right:-190px;top:-190px;box-shadow:0 0 0 35px #ffffff06,0 0 0 75px #ffffff04}.right:after{width:280px;height:280px;left:-190px;bottom:-130px;box-shadow:0 0 0 30px #ffffff05}
+.chat-panel{position:relative;z-index:1;width:100%;max-width:650px;margin:auto;min-height:min(780px,calc(100vh - 84px));height:calc(100vh - 84px);max-height:900px;background:#fbfaf5;border-radius:15px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 22px 65px #001c14a0;border:1px solid #ffffff36}.chat-top{background:#064332;padding:19px 21px;color:#fff;display:flex;align-items:center;gap:12px;position:relative}.botmark{width:39px;height:39px;border-radius:50%;background:#ffffff12;display:grid;place-items:center;border:1px solid #ffffff28;box-shadow:none;color:#fff}.bot-info strong{font-family:'Playfair Display',Georgia,serif;font-size:17px;display:block;letter-spacing:0}.bot-info small{font-size:10px;color:#d0e1d4;display:flex;align-items:center;gap:7px;margin-top:3px}.top-actions{margin-left:auto;display:flex;gap:7px}.icon-btn{border:1px solid #ffffff22;background:#ffffff0d;color:#fff;width:31px;height:31px;border-radius:50%;display:grid;place-items:center}
+.chat-caption{padding:12px 18px;background:#f1f0e9;border-bottom:1px solid #e8e5dc;color:#77796e;font-size:10px;display:flex;align-items:center;gap:8px}.chat-caption svg{color:#326448}.chat-body{flex:1;min-height:0;position:relative;background:#fbfaf5;display:flex;flex-direction:column}.welcome{padding:20px 19px 8px}.welcome h2{font-family:'Playfair Display',Georgia,serif;font-size:24px;margin:0 0 6px;color:#252820}.welcome p{font-size:11px;line-height:1.6;color:#85867c;margin:0;max-width:360px}.quick-label{font-size:9px;text-transform:uppercase;letter-spacing:1.25px;color:#929388;font-weight:700;padding:13px 19px 8px}.quick-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:0 17px 13px}.quick{border:1px solid #e7e4da;border-radius:8px;background:#fffefa;padding:10px;display:flex;align-items:center;gap:9px;text-align:left;color:#4f554a;font:600 10px 'DM Sans',sans-serif;cursor:pointer;transition:background .18s,border-color .18s}.quick .qi{width:28px;height:28px;border-radius:7px;background:#edf3eb;color:#285e43;display:grid;place-items:center;flex:none}.quick:hover{border-color:#b5cbb8;background:#f5f8f1}
+.messenger-slot{position:relative;flex:1;min-height:300px;border-top:1px solid #ebe8df;background:#fbfaf5}.messenger-slot:before{content:"Your conversation will appear here";position:absolute;inset:0;display:grid;place-items:center;color:#aaa99e;font-size:11px;pointer-events:none}.messenger-slot df-messenger{position:absolute;inset:0;width:100%;height:100%;z-index:2;--df-messenger-bot-message:#edf3eb;--df-messenger-button-titlebar-color:#064332;--df-messenger-button-titlebar-font-color:#fff;--df-messenger-chat-background-color:#fbfaf5;--df-messenger-font-color:#252820;--df-messenger-input-box-color:#fffefa;--df-messenger-input-font-color:#252820;--df-messenger-input-placeholder-font-color:#929388;--df-messenger-send-icon:#285e43;--df-messenger-user-message:#e2eee4;--df-messenger-message-bot-background:#edf3eb;--df-messenger-chat-border-radius:0}.chat-bottom{padding:10px 15px;background:#fffefa;border-top:1px solid #eae7df;color:#99998e;font-size:9px;display:flex;align-items:center;justify-content:space-between;gap:8px}.powered{display:flex;align-items:center;gap:6px}.powered b{color:#285e43}
+@media(max-width:1000px){body{padding:12px}.app{grid-template-columns:1fr;min-height:calc(100vh - 24px)}.left{padding:30px clamp(20px,6vw,60px)}.hero{padding:48px 0 35px}.right{min-height:780px;padding:16px}.chat-panel{height:740px;min-height:650px}.left-footer{margin-top:25px}}
+@media(max-width:560px){body{padding:0;background:#f6f4ed}.app{border:0;border-radius:0;min-height:100vh}.left{padding:22px 19px 25px}.brandname{font-size:23px}.live{margin-left:auto;font-size:8px;padding:7px 8px}.hero{padding:43px 0 30px}h1{font-size:46px}.lead{font-size:13px}.feature-row{gap:7px}.feature-pill{font-size:9px;padding:8px}.cards{gap:8px}.card{padding:13px;min-height:108px}.card-icon{width:29px;height:29px}.card strong{font-size:12px}.card p{font-size:9px}.left-footer{font-size:9px;align-items:flex-start;flex-direction:column}.right{padding:0;min-height:760px}.chat-panel{border-radius:0;height:760px;min-height:760px;max-height:none}.chat-top{padding:17px}.welcome{padding:19px 17px 8px}.quick-grid{padding:0 14px 12px}.quick{font-size:9px;padding:9px}.chat-caption{padding:11px 16px}.messenger-slot{min-height:330px}}
+  </style>
+</head>
+<body>
+  <main class="app">
+    <section class="left">
+      <header class="brand">
+        <div class="brandmark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5 12 4l9 4.5-9 4.5L3 8.5Z"/><path d="M6 10v5c3.5 3 8.5 3 12 0v-5M21 9v6"/><path d="M9 20h6"/></svg></div>
+        <div><div class="brandname">AcadMate</div><div class="brandtag">YOUR CAMPUS COMPANION</div></div>
+        <div class="live"><i></i> ACADEMIC ASSISTANT</div>
+      </header>
+      <div class="hero">
+        <div class="eyebrow">LIVE ACADEMIC ASSISTANT</div>
+        <h1>Meet AcadMate.</h1>
+        <p class="lead">Instant answers from the Academic Handbook and live Term Timetable — no digging through PDFs or spreadsheets.</p>
+        <div class="feature-row">
+          <div class="feature-pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg>Quick answers</div>
+          <div class="feature-pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v14H4zM8 3v4m8-4v4M4 10h16"/></svg>Exam information</div>
+          <div class="feature-pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg>Campus guidance</div>
+        </div>
+      </div>
+      <div class="section-head"><strong>Explore what you can ask</strong><span>MADE FOR STUDENTS</span></div>
+      <div class="cards">
+        <article class="card"><div class="card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h3m-3 3h7"/></svg></div><strong>Attendance & policies</strong><p>Understand attendance rules, requirements and academic policies.</p></article>
+        <article class="card"><div class="card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><strong>Live exam dates</strong><p>Check your upcoming exams, dates and available time slots.</p></article>
+        <article class="card"><div class="card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5l8-2 8 2v14l-8 2-8-2Z"/><path d="M12 3v18M8 8h1m6 0h1m-8 5h1m6 0h1"/></svg></div><strong>Elective prerequisites</strong><p>Find course prerequisites and elective eligibility information.</p></article>
+        <article class="card"><div class="card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></div><strong>Grading & re-exams</strong><p>Understand grading rules, re-exam policies and academic processes.</p></article>
+      </div>
+      <footer class="left-footer"><span>© 2026 AcadMate · Built for a better campus experience</span><span class="secure-note"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Connected to your academic assistant</span></footer>
+    </section>
+    <section class="right" aria-label="AcadMate live assistant">
+      <div class="chat-panel">
+        <header class="chat-top">
+          <div class="botmark"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5 12 4l9 4.5-9 4.5L3 8.5Z"/><path d="M6 10v5c3.5 3 8.5 3 12 0v-5M21 9v6"/></svg></div>
+          <div class="bot-info"><strong>AcadMate Assistant</strong><small><span class="online"><i></i></span> Here to help, anytime</small></div>
+          <div class="top-actions"><button class="icon-btn" aria-label="Information" title="About AcadMate"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></button></div>
+        </header>
+        <div class="chat-caption"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v5c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg> Ask about your academics. Get answers in seconds.</div>
+        <div class="chat-body">
+          <div class="welcome"><h2>Hello, student! <span aria-hidden="true">✦</span></h2><p>I'm AcadMate, your academic assistant. What would you like to know today?</p></div>
+          <div class="quick-label">TRY ASKING</div>
+          <div class="quick-grid">
+            <button class="quick" type="button"><span class="qi"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span>When is my next exam?</button>
+            <button class="quick" type="button"><span class="qi"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v16H4zM8 8h8m-8 4h8m-8 4h5"/></svg></span>When is the MRM exam?</button>
+            <button class="quick" type="button"><span class="qi"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 2.5-5 6-5s6 2 6 5m2-9a3 3 0 1 0 0-6m1 10c2.5.3 4 2 4 4"/></svg></span>Who teaches my course?</button>
+            <button class="quick" type="button"><span class="qi"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg></span>What are the attendance rules?</button>
+          </div>
+          <div class="messenger-slot">
+            <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+            <df-messenger
+              intent="WELCOME"
+              chat-title="AcadMate"
+              agent-id="fcc74d67-aa01-4e76-8d5b-54c6f235406e"
+              language-code="en"
+            ></df-messenger>
+          </div>
+        </div>
+        <footer class="chat-bottom"><span>AcadMate can make mistakes. Verify important academic notices.</span><span class="powered">Powered by <b>Dialogflow</b></span></footer>
+      </div>
+    </section>
+  </main>
+  <script>
+    // Dialogflow Messenger owns the live conversation. Quick prompts are visual suggestions;
+    // use the Messenger input to send a question so the existing ES + Make flow stays intact.
+    document.querySelectorAll('.quick').forEach((button)=>{
+      button.addEventListener('click',()=>{
+        const messenger=document.querySelector('df-messenger');
+        const query=button.textContent.trim();
+        if(messenger && typeof messenger.sendQuery==='function') messenger.sendQuery(query);
+        else {
+          const input=document.querySelector('df-messenger');
+          if(input) input.scrollIntoView({behavior:'smooth',block:'center'});
+        }
+      });
+    });
+  </script>
+</body>
+</html>
